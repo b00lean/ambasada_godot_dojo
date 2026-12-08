@@ -3,6 +3,9 @@
 [ext_resource type="Texture2D" uid="uid://debtbgeku03m1" path="res://INVENTÁŘ - kopie.svg" id="2_r7gci"]
 [ext_resource type="Texture2D" uid="uid://p8xrjmyve123" path="res://srdce.svg" id="3_6x32e"]
 [ext_resource type="PackedScene" uid="uid://bnk5ubfrreimi" path="res://level_1.tscn" id="3_j2bjl"]
+[ext_resource type="PackedScene" uid="uid://dfe2sq308wuir" path="res://ZK (1).fbx" id="4_kuwdb"]
+[ext_resource type="PackedScene" uid="uid://bqdq7manuhqvk" path="res://RUBÍNOVÝ KLÍČOVITÝ NEJKLÍČOVATĚJŠÍ KLÍČOVÝ KLÍČ.fbx" id="5_nfvl1"]
+[ext_resource type="PackedScene" uid="uid://b1y4d7tspnecx" path="res://SMARAGDOVÝ KLÍČOVITÝ NEJKLÍČOVATĚJŠÍ KLÍČOVÝ KLÍČ.fbx" id="6_j2bjl"]
 
 [sub_resource type="BoxMesh" id="BoxMesh_h573q"]
 size = Vector3(2.97583, 1, 3.2333984)
@@ -44,7 +47,7 @@ position = Vector2(57, 63.999985)
 scale = Vector2(0.19647355, 0.18210152)
 texture = ExtResource("3_6x32e")
 
-[node name="Label" type="Label" parent="." unique_id=1533383881]
+[node name="level" type="Label" parent="." unique_id=1533383881]
 offset_left = 991.0
 offset_top = 4.0
 offset_right = 1148.0
@@ -52,7 +55,7 @@ offset_bottom = 59.0
 text = "LEVEL: 1"
 label_settings = SubResource("LabelSettings_yteuk")
 
-[node name="Label2" type="Label" parent="." unique_id=413624727]
+[node name="životy" type="Label" parent="." unique_id=413624727]
 offset_left = 38.0
 offset_top = 26.0
 offset_right = 197.0
@@ -61,3 +64,12 @@ theme = SubResource("Theme_yteuk")
 theme_override_colors/font_color = Color(0, 0.79383254, 0.79383266, 1)
 text = "57"
 label_settings = SubResource("LabelSettings_cgtqf")
+
+[node name="KLIC" parent="." unique_id=107147028 instance=ExtResource("4_kuwdb")]
+transform = Transform3D(0.0026705603, 0, 0, 0, -0.0046896976, 0, 0, 0, 0.0027718768, -4.4130177, 0.8483647, -4.0186386)
+
+[node name="RUBÍNOVÝ KLÍČOVITÝ NEJKLÍČOVATĚJŠÍ KLÍČOVÝ KLÍČ" parent="." unique_id=946752307 instance=ExtResource("5_nfvl1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -431.8162, 4.0375443, 335.49686)
+
+[node name="SMARAGDOVÝ KLÍČOVITÝ NEJKLÍČOVATĚJŠÍ KLÍČOVÝ KLÍČ" parent="." unique_id=415399754 instance=ExtResource("6_j2bjl")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -598.2965, 6.295044, 341.47122)

@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d34btxlehslvl"]
 
 [ext_resource type="Script" uid="uid://ccysij8yn2mx6" path="res://dvere.gd" id="1_r6pv8"]
+[ext_resource type="Material" uid="uid://l5oaao4x4wd6" path="res://materialy/zelena.tres" id="2_vfhyi"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_nrf0f"]
 
@@ -114,6 +115,8 @@ _data = {
 &"zavreni_dveri": SubResource("Animation_vfhyi")
 }
 
+[sub_resource type="CylinderMesh" id="CylinderMesh_yteuk"]
+
 [node name="raf" type="Node3D" unique_id=930087524]
 
 [node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=1689725844]
@@ -164,6 +167,11 @@ shape = SubResource("ConcavePolygonShape3D_j0bur")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=151486360]
 libraries/ = SubResource("AnimationLibrary_vfhyi")
+
+[node name="DIRA ZELENA" type="MeshInstance3D" parent="." unique_id=879642238]
+transform = Transform3D(-4.4630266e-05, -0.0014459876, -0.07879794, -0.11529518, 0.00032232425, 0, -0.0010700563, -0.034669116, 0.0032865235, 0.94250965, 0.87461174, -0.07432212)
+material_override = ExtResource("2_vfhyi")
+mesh = SubResource("CylinderMesh_yteuk")
 
 [connection signal="body_entered" from="dvere/Area3D" to="dvere" method="_on_area_3d_body_entered"]
 [connection signal="body_entered" from="dvere/Area3D2" to="dvere" method="_on_area_3d_2_body_entered"]
