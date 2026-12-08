@@ -17,6 +17,8 @@ func _physics_process(_delta: float) -> void:
 		$Male_Ranger/AnimationPlayer.play("PlayerAnimations/Walk")
 	elif Input.is_key_pressed(KEY_S):
 		input_dir.y += 0.1
+		$Male_Ranger/AnimationPlayer.play_backwards("PlayerAnimations/Walk")
+	
 	else:
 		$Male_Ranger/AnimationPlayer.play("PlayerAnimations/Idle")
 		
